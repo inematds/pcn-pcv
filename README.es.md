@@ -6,7 +6,7 @@
 
 ## Qué es
 
-Un material gratuito en dos etapas sobre los ataques que, en noviembre y diciembre de 2026, paralizaron bancos, puertos y hospitales en Brasil y en el mundo. La primera etapa es un dosier con los hechos, una captura de cada noticia y un sello que distingue entre hechos confirmados, relatos y alegaciones. La segunda es el plan: el PCN (Plan de Continuidad del Negocio) para la empresa y el PCV (Plan de Continuidad de la Vida) para la casa y la familia, con un índice que indica cuántos días aguanta cada cosa y una prueba de 24 horas. Sirve para quienes tienen una empresa, cuidan de una familia o están a cargo de un servicio público. Basta con leer y completar el plan, en papel o con una IA conversacional. No es una consultoría.
+Un material gratuito en dos etapas sobre los ataques que, en noviembre y diciembre de 2026, afectaron a bancos, puertos y hospitales en Brasil y en el mundo. La primera etapa es un dosier con los hechos, una captura de cada noticia y un sello que distingue entre hechos confirmados, relatos y alegaciones. La segunda es el plan: el PCN (Plan de Continuidad del Negocio) para la empresa y el PCV (Plan de Continuidad de la Vida) para la casa y la familia, con un índice que indica cuántos días aguanta cada cosa y una prueba de 24 horas. Sirve para quienes tienen una empresa, cuidan de una familia o están a cargo de un servicio público. Basta con leer y completar el plan, en papel o con una IA conversacional. No es una consultoría.
 
 ## 📖 Guía de uso
 

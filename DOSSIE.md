@@ -9,7 +9,7 @@ Selo de cada item:
 - 🟡 **Relato**: veículo publicou, mas a fonte é anônima ou a empresa não confirmou.
 - ⚠️ **Alegação**: número dito pelo criminoso ou estimativa de interessados, sem confirmação.
 
-Como foi checado: `fontes/verificacao-noticias.md` (pesquisa) e `fontes/textos/` (texto de cada página lida, 16/12).
+Como foi checado: `fontes/verificacao-noticias.md` (pesquisa) e `fontes/textos/` (texto de cada página lida, 16/12; fica só na cópia local).
 
 ---
 
@@ -32,7 +32,7 @@ Como foi checado: `fontes/verificacao-noticias.md` (pesquisa) e `fontes/textos/`
 | out. e 09–10/12 | **Hospital Albert Einstein** | Segundo ataque confirmado em dois meses: acesso indevido a dados cadastrais, documentos e informações de saúde de pacientes. Comunicou ANPD e PF. | ✅ | `04b-einstein.png` — [Times Brasil/CNBC, 10/12](https://timesbrasil.com.br/brasil/einstein-e-alvo-de-segundo-ataque-hacker-em-dois-meses-dados-pessoais-de-pacientes-foram-acessados/) · 1º ataque: `04-einstein.png` [SBT News, 08/10](https://sbtnews.sbt.com.br/noticia/saude/einstein-diz-que-ataque-hacker-acessou-dados-de-pacientes) |
 | | | O grupo WhiteArmor diz ter **164 GB** e pede resgate. | ⚠️ | idem |
 | 11/12 | **Caixa** | Coluna relata, com fontes ligadas ao banco, desvio de **cerca de R$ 140 milhões via Pix** de uma conta interna, sem ataque a contas de clientes. No fechamento a Caixa não tinha respondido; depois mandou nota, publicada na mesma coluna: "não há registro recente de perda financeira ou vazamento de dados". | 🟡 | `02-caixa-coluna.png` — [Tribuna de Minas, coluna Esplanada, 11/12](https://tribunademinas.com.br/colunas/esplanada/11-12-2026/o-grande-assalto.html) |
-| 15/12 | **Caixa / PF** | Operação Serviço Especializado: grupo aliciava empregados e terceirizados para rodar programa malicioso e gerar tokens de segurança; ao menos **3.168 tokens** em menos de um mês e consultas a **25.839 CPFs**. Investigação desde 2023. Sem ligação oficial com o caso de 11/12. | ✅ | `01-caixa-operacao.png`, `01b-caixa-operacao.png` — [Rede MRio, 15/12](https://redemrio.com.br/pf-deflagra-operacao-servico-especializado-para-reprimir-fraudes-contra-a-caixa/) · [Acessa, 15/12](https://www.acessa.com/noticias/2026/12/346307-pf-desarticula-quadrilha-que-agia-contra-correntistas-da-caixa.html) |
+| 15/12 | **Caixa / PF** | Operação Serviço Especializado contra um grupo suspeito de aliciar empregados e terceirizados para rodar programa malicioso e gerar tokens de segurança; ao menos **3.168 tokens** em menos de um mês e consultas a **25.839 CPFs**. Investigação desde 2023. Sem ligação oficial com o caso de 11/12. | ✅ | `01-caixa-operacao.png`, `01b-caixa-operacao.png` — [Rede MRio, 15/12](https://redemrio.com.br/pf-deflagra-operacao-servico-especializado-para-reprimir-fraudes-contra-a-caixa/) · [Acessa, 15/12](https://www.acessa.com/noticias/2026/12/346307-pf-desarticula-quadrilha-que-agia-contra-correntistas-da-caixa.html) |
 | 21/11 → 15/12 | **Polícia Civil de MT** | Operação Ravenloft: suspeitos usaram **credenciais vazadas** para entrar nos sistemas da própria Polícia Civil e tentar levar dados; três presos (GO e SP). | ✅ | `05b-mt.png`, `05-mt.png` — [AtualMT, 15/12](https://atualmt.com.br/2026/12/15/policia-civil-mt-mira-grupo-suspeito-de-ataque-cibernetico-e-cumpre-mandados-em-dois-estados) · [Só Notícias, 15/12](https://sonoticias.com.br/policia/policia-civil-de-mato-grosso-faz-operacao-contra-suspeitos-de-invadir-sistemas-institucionais) |
 
 ## Mundo: do incidente digital ao dia a dia

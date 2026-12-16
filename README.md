@@ -6,7 +6,7 @@
 
 ## O que é
 
-Um material gratuito em dois degraus sobre os ataques que, em novembro e dezembro de 2026, pararam bancos, portos e hospitais no Brasil e no mundo. O primeiro degrau é um dossiê com os fatos, o print de cada notícia e um selo que separa fato confirmado, relato e alegação. O segundo é o plano: o PCN (Plano de Continuidade dos Negócios) para a empresa e o PCV (Plano de Continuidade da Vida) para a casa e a família, com o índice de quantos dias cada coisa aguenta e um teste de 24 horas. Serve para quem tem empresa, cuida de uma família ou responde por um serviço público. Basta ler e preencher, no papel ou com uma IA de conversa. Não é consultoria.
+Um material gratuito em dois degraus sobre os ataques que, em novembro e dezembro de 2026, atingiram bancos, portos e hospitais no Brasil e no mundo. O primeiro degrau é um dossiê com os fatos, o print de cada notícia e um selo que separa fato confirmado, relato e alegação. O segundo é o plano: o PCN (Plano de Continuidade dos Negócios) para a empresa e o PCV (Plano de Continuidade da Vida) para a casa e a família, com o índice de quantos dias cada coisa aguenta e um teste de 24 horas. Serve para quem tem empresa, cuida de uma família ou responde por um serviço público. Basta ler e preencher, no papel ou com uma IA de conversa. Não é consultoria.
 
 ## 📖 Guia de uso
 
@@ -27,7 +27,7 @@ Leia o DOSSIE.md e o PLANO.md do repositório https://github.com/inematds/pcn-pc
 | [`fontes/ANALISE.md`](fontes/ANALISE.md) | Análise dos 3 vídeos (Metrópoles, Atila Iamarino, CNN) e dos 2 PDFs de origem |
 | [`fontes/verificacao-noticias.md`](fontes/verificacao-noticias.md) | Checagem de cada notícia: o que a fonte diz, divergências e a forma segura de afirmar |
 | `fontes/prints/` | Print de cada matéria (16/12/2026) e `CREDITOS.md` |
-| `fontes/textos/` | Texto extraído de cada página lida, para conferir título e data |
+| `fontes/textos/` | (local, fora do git) texto extraído de cada página lida, para conferir título e data |
 | `guia/` | A página do guia em PT, EN e ES |
 | `video/pedido.txt` | O pedido do vídeo explicativo (explicavideos) |
 | `tools/` | Scripts de print (`prints.sh`, `prints-limpos.mjs`) e da esteira do vídeo (`video.sh`) |
