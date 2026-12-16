@@ -56,7 +56,7 @@ Leia o DOSSIE.md e o PLANO.md do repositório https://github.com/inematds/pcn-pc
 | 6 | Guia PT/EN/ES no padrão INEMA | `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py pcn-pcv --monta` / `--idiomas`; `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py pcn-pcv` | 🧠 |
 | 7 | Revisão independente | Agent novo pelo runbook `revisor-independente.md` | 🤖 |
 | 8 | Publicar guia | `git push` (GitHub Pages via Actions) | 🧠 |
-| 9 | Vídeo explicativo 16:9 + 9:16 no lives1 e lives4 (ficha → avatar no estúdio HeyGen → visual → entrega) | `systemd-run --user --unit=pcn-pcv-video bash tools/video.sh ~/projetos/output/pcn-pcv-ev video/pedido.txt` | ⚙️ + 🤖 |
+| 9 | Vídeo explicativo 16:9 + 9:16 no lives1 e lives4 (ficha → avatar no estúdio HeyGen → visual → entrega) | `systemd-run --user --unit=pcn-pcv-video bash tools/video.sh ~/projetos/output/pcn-pcv-ev video/pedido.txt` | ⚙️ + 🤖 | Se o QA reprovar as imagens: escrever `CORRECAO.md` na pasta da produção e rodar `tools/refaz-visual.sh` (mesmo avatar).
 | 10 | Portal inema.club e tópico no INEMA.INFRA (Telegram) | skills `atualiza-portal` e `postar-telegram` | 🧠 |
 | 11 | Ligar o vídeo publicado ao guia | `python3 ~/projetos/guia-videos/guia_videos.py vincular <url> pcn-pcv --tipo explicativo` | ⚙️ |
 
