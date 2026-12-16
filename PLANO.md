@@ -83,6 +83,7 @@ autonomia observado · ação corretiva e data do novo teste. O primeiro serviç
 ## Ferramentas prontas
 
 - **Kit Continuidade** (folhas para imprimir + verificador): https://inematds.github.io/continuidade-ciber/guia/
+- **Caminho Seguro** (guia do PCV para a família): https://inematds.github.io/caminho-seguro/guia/
 - **Auditoria de segurança grátis para a empresa:** https://inematds.github.io/auditoria-seguranca/guia/
 
 > A verdadeira autonomia é quando aquilo que você construiu continua existindo, funcionando e gerando valor mesmo na

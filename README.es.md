@@ -38,6 +38,7 @@ Lee el DOSSIE.md y el PLANO.md del repositorio https://github.com/inematds/pcn-p
 
 - Hojas para imprimir y verificador del plan: [Kit de Continuidad](https://inematds.github.io/continuidade-ciber/guia/)
 - Seguridad de la empresa: [Auditoría de seguridad gratuita](https://inematds.github.io/auditoria-seguranca/guia/)
+- PCV para la familia: [Caminho Seguro](https://inematds.github.io/caminho-seguro/guia/es/)
 
 ---
 

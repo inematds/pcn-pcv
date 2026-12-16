@@ -38,6 +38,7 @@ Read DOSSIE.md and PLANO.md from the repository https://github.com/inematds/pcn-
 
 - Printable worksheets and plan checker — [Continuity Kit](https://inematds.github.io/continuidade-ciber/guia/)
 - Business security — [Free security audit](https://inematds.github.io/auditoria-seguranca/guia/)
+- LCP for your family: [Caminho Seguro](https://inematds.github.io/caminho-seguro/guia/en/)
 
 ---
 
