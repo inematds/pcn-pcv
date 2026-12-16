@@ -1,0 +1,119 @@
+
+Polícia Civil MT mira grupo suspeito de ataque cibernético e cumpre mandados em dois estados
+Facebook
+Instagram
+Página Inicial
+Polícia
+Política
+Geral
+Mato Grosso
+Economia
+Saúde
+Vídeos
+Variedades
+Curtas
+Cidades
+Esportes
+Buscar
+Entrar
+Bem-vindo! Entre na sua conta
+seu usuário
+sua senha
+Forgot your password? Get help
+Recuperar senha
+Recupere sua senha
+seu e-mail
+Uma senha será enviada por e-mail para você.
+Mato Grosso,   
+quarta-feira, 16
+de
+dezembro
+de
+2026
+Entrar / Cadastrar
+Entrar / Cadastrar
+No menu items!
+Facebook
+Instagram
+Página Inicial
+Polícia
+Política
+Geral
+Mato Grosso
+Economia
+Saúde
+Vídeos
+Variedades
+Curtas
+Cidades
+Esportes
+Início
+Polícia
+Polícia Civil MT mira grupo suspeito de ataque cibernético e cumpre mandados...
+Polícia
+Polícia Civil MT mira grupo suspeito de ataque cibernético e cumpre mandados em dois estados
+Share
+Facebook
+Twitter
+WhatsApp
+Email
+Print
+A Polícia Civil de Mato Grosso, instaurou procedimento investigativo para apurar um incidente de segurança cibernética que resultou em acesso não autorizado a sistemas institucionais e tentativa de subtração de dados pertencentes à Polícia Civil.
+Nesta terça-feira (15.12) são cumpridos na Operação Ravenloft, dez mandados judiciais, sendo três de prisão temporária, quatro de busca e apreensão e três de afastamento de sigilo telemático. Os alvos são nas cidades de Jataí (GO) e em São Paulo (SP).
+Durante cumprimento dos mandados, além das três prisões por força das ordens judiciais, na cidade de Jataí (GO), um adolescente também foi apreendido em flagrante por ato infracional análogo ao crime de invasão de dispositivo informático. 
+ A investigação da Delegacia Especializada de Repressão a Crimes Informáticos (DRCI), em conjunto com a Coordenadoria de Tecnologia e Inovação (COTI), embasou as ordens judiciais que foram decretadas pelo Núcleo de Justiça 4.0 do Juiz das Garantias – Polo Cuiabá.
+Os suspeitos são investigados pelos crimes de associação criminosa e invasão de dispositivo informático qualificada pela obtenção de conteúdo de comunicações ou segredos institucionais.
+ As diligências iniciaram em novembro deste ano, e indicaram que indivíduos utilizaram credenciais válidas para acessar sistemas corporativos buscando subtrair dados, sem registro de exploração de vulnerabilidades de software ou alteração na integridade dos bancos de dados institucionais.
+Detecção e Vetor do Ataque
+O incidente teve início em 21 de novembro de 2026 e foi detectado no dia 23 de novembro de 2026, após o Centro de Operações de Segurança (SOC) emitir um alerta referente a um volume anômalo de tráfego de dados originado de um endereço IP externo. 
+ As equipes da COTI aplicaram imediatamente os protocolos de contenção para bloquear o acesso não autorizado e mitigar os danos sofridos.
+O caso foi imediatamente comunicado à DRCI que realizou complexa investigação cibernética para identificar as máquinas virtuais utilizadas no ataque, o local onde estavam hospedadas e identificar os autores do crime, moradores do estado de Goiás.
+Modus Operandi
+Conforme apurado pela DRCI, de posse das credenciais expostas, os suspeitos estruturaram uma operação computacional complexa.
+Para viabilizar o crime, o grupo contratou uma máquina virtual privada (VPS) junto a uma empresa prestadora de serviços de hospedagem sediada em São Paulo (SP). 
+ Por meio dessa VPS, os investigados executaram scripts de automação que realizaram consultas concentradas nos domínios e APIs da Polícia Civil de Mato Grosso, resultando em acessos indevidos nos sistemas. 
+Representação Judicial e Medidas Cautelares
+Conforme o delegado titular da DRCI, Sued Dias Junior, o crescimento dos crimes cibernéticos próprios, notadamente as invasões de sistemas, públicos e privados, exige uma resposta estatal firme, de forma a desestimular esse tipo de conduta. 
+ Já o delegado adjunto da DRCI, responsável pela operação, Guilherme Campomar da Rocha, pontuou que diante dos fatos e do risco iminente de disseminação ou comercialização irreversível das informações, a Polícia Civil rapidamente identificou a estrutura utilizada e os autores do crime. 
+ “Foram representados pelos pedidos de prisão temporária dos envolvidos, e de busca e apreensão em endereços localizados em Goiás e São Paulo, com o objetivo de apreender dispositivos eletrônicos, mídias e os servidores de hospedagem”, destacou o delegado.
+Cooperação interestadual 
+O trabalho operacional conta com apoio da Perícia Oficial e Identificação Técnica (Politec), e das Polícias Civis dos Estados de Goiás (PCGO) e de São Paulo (PCSP).  
+Fonte: 
+Policia Civil MT – MT
+Artigo anterior
+Agro pode recuperar rentabilidade em 2027, mas custos e clima limitam avanço das margens
+Próximo artigo
+Polícia Civil cumpre ordens judiciais contra grupo envolvido em fraudes que somam mais de R$ 50 milhões
+Últimas notícias
+PM prendeu três suspeitos com quase 4 kg de drogas em Barra do Bugres
+15 de dezembro de 2026
+Mega-Sena sorteia prêmio estimado em R$ 16 milhões nesta terça-feira (15)
+15 de dezembro de 2026
+STF forma maioria para escala 5×2 começar nesta quarta e rejeita adiamento
+15 de dezembro de 2026
+Morre jovem baleado por PM após invadir quartel em MT
+15 de dezembro de 2026
+VÍDEO: Sistema de segurança ajuda na recuperação de carro e suspeito é preso
+15 de dezembro de 2026
+PRF apreende mais de 519 kg de drogas escondidas em carga de abóboras na BR-364
+15 de dezembro de 2026
+Mpox chega a Várzea Grande e Mato Grosso soma sete casos confirmados em 2026
+15 de dezembro de 2026
+Denúncia leva PM a prender dupla suspeita de utilizar quitinete como ponto de tráfico em MT
+15 de dezembro de 2026
+Carregar mais
+Sobre Nós
+O AtualMT é o seu site de notícias e entretenimento. Nós fornecemos a você as últimas notícias diretamente do dia-a-dia.
+Editora-responsável
+*Larissa Ariane Grella
+*DRT - 0002257/MT
+Portal Atual MT
+TELEFONE: (65) 99937-0474.
+Contato: 
+atualmt@gmail.com
+Siga-nos
+Facebook
+Instagram
+Telegram
+© AtualMT.com.br - 2021
+Principal

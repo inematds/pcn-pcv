@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PCN and PCV — how many days can your business and household go without banking, internet, and power?</title>
+<meta name="description" content="Attacks are already disrupting banks, ports, and hospitals. Get the report with screenshots of each news story, plus a plan for your business (PCN) and a plan for your household (PCV). Free.">
+<meta property="og:title" content="Attacks can shut down banks. How many days can you manage?">
+<meta property="og:description" content="See the report on attacks in November and December 2026, with screenshots and plans for your business (PCN) and household (PCV). Free at inema.club.">
+<meta property="og:image" content="https://inematds.github.io/pcn-pcv/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/pcn-pcv/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/pcn-pcv/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/pcn-pcv/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+/* só as cenas deste guia */
+.scan [data-at]{opacity:.18;transition:opacity .45s,transform .45s}
+.scan [data-at].on{opacity:1}
+.scan [data-at].cur{transform:scale(1.02)}
+.cena-pcn .loja{display:grid;gap:10px}
+.cena-pcn .caixa-reg{display:flex;align-items:center;gap:10px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.cena-pcn .ico{font-size:1.6rem}
+.cena-pcn .st{margin-left:auto;font:700 .78rem Sora,sans-serif;padding:.2em .6em;border-radius:99px;background:#16a34a22;color:#16a34a}
+.cena-pcn .falha{padding:10px 12px;border-radius:12px;background:#dc262622;color:#ef4444;font-weight:700}
+.cena-pcn .planob{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.cena-pcn .planob li{padding:9px 12px;border:1px dashed var(--line);border-radius:10px}
+.saldo{margin-top:6px;padding:10px 12px;border-radius:12px;background:var(--fill);color:var(--tinta)}
+.cena-pcv .dias{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;font:700 .75rem Sora,sans-serif;color:var(--mut);margin-bottom:10px}
+.cena-pcv .barras{display:grid;gap:9px}
+.cena-pcv .bar{display:grid;grid-template-columns:96px 1fr;align-items:center;gap:10px;font-size:.88rem}
+.cena-pcv .bar .b{display:block;height:14px;border-radius:7px;background:var(--amb);width:8%;opacity:1;transition:width .6s}
+.cena-pcv .bar .b.on.agua{width:55%}.cena-pcv .bar .b.on.comida{width:78%}.cena-pcv .bar .b.on.remedio{width:100%}.cena-pcv .bar .b.on.luz{width:22%;background:#ef4444}
+.cena-pcd .nuvem{display:grid;gap:10px}
+.cena-pcd .no{padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.cena-pcd .corte{padding:8px 12px;border-radius:12px;background:#dc262622;color:#ef4444;font-weight:700}
+.cena-pcd .nos{display:grid;gap:8px;padding-left:18px;border-left:3px solid var(--amb)}
+.selo{display:inline-block;font:700 .7rem Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:.15em .55em;border-radius:6px;vertical-align:1px}
+.selo.ok{background:#16a34a22;color:#16a34a}.selo.rel{background:#eab30833;color:#a16207}.selo.ale{background:#dc262622;color:#dc2626}
+.prints{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin:18px 0}
+.prints figure{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg2)}
+.prints img{display:block;width:100%;height:auto;aspect-ratio:900/540;object-fit:cover;object-position:top}
+.prints figcaption{padding:12px 14px;font-size:.9rem;line-height:1.5}
+.prints figcaption i{color:var(--mut)}
+.cascata{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
+.cascata .cx{padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--bg2);display:grid;gap:6px;position:relative}
+.cascata .cx span{color:var(--mut);font-size:.9rem}
+@media (max-width:760px){.cascata{grid-template-columns:1fr 1fr}}
+@media (prefers-reduced-motion:reduce){.scan [data-at]{opacity:1;transition:none}.cena-pcv .bar .b{transition:none}}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🛡️ PCN and PCV</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Sections"><a href="#jeitos">The 3 plans</a><a href="#importantes">The facts</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
+  <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">PCN and PCV</span> <span class="esp">Continuity at Work and at Home</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">Attacks shut banks down.</span> <span class="l">Your home feels it next.</span> <span class="l">See how long you'd last.</span></span>
+</h1>
+<p class="lead">In six weeks, attacks shut down the Port of Santos, exposed patient information at Einstein, and brought Brazil’s Federal Police to Caixa. Here are the facts, with a screenshot of each news story. Use the plan to see how many days your business (PCN) and your household (PCV) can get by without banking, internet, or power.</p>
+</div>
+<figure class="f2"><img alt="Banner asking “How many days can you get by?” A family is in the kitchen at night, and a phone shows a declined payment." height="788" src="../assets/banner-en.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Copy the prompt and get started</a>
+<a class="btn ghost" href="#importantes">See the facts</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free. No coding needed. Just a pen, paper, and half an hour.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Each case includes a screenshot of the news story, the outlet, and the date.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Checked on December 16, 2026, to show what’s confirmed, what’s reported, and what’s alleged.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="An hourglass on a table at night, next to a flashlight that’s on, a closed laptop, a bottle of water, and a can of food" height="733" src="../assets/hero.jpg" width="1100"/></figure>
+</div></header>
+
+<main>
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">In one sentence</p>
+<p class="frase"><strong>You want to know if your business and your household can keep going when banking, internet, or power goes down.</strong> This free resource gives you three things:</p>
+<ul class="tres-j">
+<li>the report: a look at the attacks in Brazil and around the world in November and December 2026, with a screenshot and a verification badge for each news story;</li>
+<li>the PCN: a plan to keep your business running when a supplier or system goes down;</li>
+<li>the PCV: the same plan for your home and family, with a scorecard showing how many days you can get by without each essential.</li>
+</ul>
+<p class="mut">First, get the facts. Then make a plan and test it. This resource is for education only.</p>
+<h2 style="margin-top:44px">What are the PCN and the PCV?</h2>
+<p class="sub">PCN stands for Business Continuity Plan. Businesses have used these plans for decades to decide what needs to keep running, who makes the call, and what to do when something goes down. PCV stands for Life Continuity Plan. It asks the same question at home: How many days can your family get by without banking, internet, power, water, or the medication you take regularly? (INEMA proposed the PCV. There’s no official standard for it yet.)</p>
+
+<p class="analogia"><b>Like in everyday life:</b> Think about the spare tire in your car. You don’t wait until you get a flat to buy one. And a spare won’t get you back on the road if it’s low on air. That’s why the last step is to test your plan.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Who it is for</p>
+<h2>This is for you if…</h2>
+<div class="publicos">
+<article class="pub"><img alt="A grocery store owner at the counter looks at a card reader that has stopped working. Customers are lined up behind her." class="quem-img" height="507" loading="lazy" src="../assets/quem-empresa.jpg" width="760"/>
+<h3>You run a small or midsize business</h3>
+<p>When your card reader, Pix, or checkout system goes down, sales stop. You want to know what to do in the first hour and how many days you can keep running without your usual supplier.</p>
+<p class="usa">Use the report and the business continuity plan</p></article>
+<article class="pub"><img alt="A couple in the kitchen at night checks a box of supplies with their child beside them. The box holds water, a flashlight, medications, and documents." class="quem-img" height="507" loading="lazy" src="../assets/quem-familia.jpg" width="760"/>
+<h3>You take care of a home and a family</h3>
+<p>Your paycheck doesn’t come through. Your card gets declined. Your medication arrives late. You want a simple list of what to keep at home and who does what if you can’t make decisions.</p>
+<p class="usa">Use the report and the household continuity plan</p></article>
+<article class="pub"><img alt="A manager in a monitoring room points to a flowchart on the board while talking to the team." class="quem-img" height="507" loading="lazy" src="../assets/quem-gestor.jpg" width="760"/>
+<h3>You’re responsible for a service that has to keep running</h3>
+<p>You might work for a city government, a school, a clinic, or a condo association. You need reliable sources to show your team the risk is real. You also need to start planning on a tight budget.</p>
+<p class="usa">Use the report to make the case and the business continuity plan to get started</p></article>
+</div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Banner with six cards: the facts and their sources, how disruptions reach your home, PCN for businesses, PCV for families, the self-sufficiency score, and the 24-hour test" height="788" loading="lazy" src="../assets/banner-grade-en.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">How it works</p>
+<h2>From fear to a plan in 4 steps</h2>
+<p class="sub">You do all four steps. An AI assistant (Claude, ChatGPT, Codex) can ask the questions and build the table for you.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>You get the facts</h3></header>
+<div class="quem"><span class="tag">You</span><p>Read the report. It covers incidents that affected a bank, a port, a hospital, and the police in Brazil, plus similar cases around the world. Each story includes a screenshot, the news outlet, the date, and a label: confirmed, reported, or alleged.</p></div>
+<p class="porque"><span>Why</span> Fear can leave you stuck. Knowing the facts and where they came from helps you act and avoid spreading rumors.</p>
+</article>
+<article class="passo">
+<header><span class="n">2</span><h3>You list what you rely on</h3></header>
+<div class="quem"><span class="tag">You</span><p>List what your business or household relies on every day: banking, Pix, electricity, internet, water, food, medicine, documents, and cloud services. Include who knows how to do what.</p></div>
+<div class="quem"><span class="tag ia">The AI</span><p>If you use the ready-to-use prompt, the AI asks about each item and suggests a backup, such as another bank account, cash, stored water, or copies of your documents.</p></div>
+<p class="porque"><span>Why</span> A list helps you see what needs a backup. Most people find out what they rely on the day it fails.</p>
+</article>
+<article class="passo">
+<header><span class="n">3</span><h3>You score your self-sufficiency</h3></header>
+<div class="quem"><span class="tag">You</span><p>For each item, score how many days you can go without it. AC0 means you need it right away. AC7 means you can go a year or more. Base your score on what you’ve tested.</p></div>
+<p class="porque"><span>Why</span> “We’ll figure it out” doesn’t give you a plan. A score shows where you need a backup.</p>
+</article>
+<article class="passo">
+<header><span class="n">4</span><h3>You run the 24-hour test</h3></header>
+<div class="quem"><span class="tag">You</span><p>Pick a day together. Turn off one service on purpose or pretend you’re away. Write down what stopped working first, who fixed it, and how long it took.</p></div>
+<p class="porque"><span>Why</span> Whatever fails first is your priority for the month. Then run longer tests of 7 days and 30 days.</p>
+</article>
+</div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">The 3 plans</p>
+<h2>Business, home, and digital life: a plan for each</h2>
+<p class="sub">All three ask the same question in different situations: How long can you keep going without your usual provider? Each animation shows an example.</p>
+<div class="jeitos-l">
+<article class="jeito-l">
+<div class="scan cena-pcn" data-cena="5"><div class="ctl"><span>The store when Pix goes down</span><button data-btn="" type="button">Pause</button></div>
+<div class="loja">
+<div class="caixa-reg"><span class="ico">🏪</span><b>Store checkout</b><span class="st ok" data-at="0">taking payments</span></div>
+<div class="falha" data-at="1">⚡ Pix and the card reader are down</div>
+<ul class="planob">
+<li data-at="2">💵 cash and change in the safe</li>
+<li data-at="3">💳 a backup card reader from another provider</li>
+<li data-at="4">📒 sales written in a notebook and entered later</li>
+</ul>
+<div class="saldo" data-at="4">The store stayed open: <b>AC2 · 72 hours</b></div>
+</div></div>
+<div class="jl-txt">
+<p class="num">Plan 1</p>
+<h3>PCN — the business</h3>
+<p class="bom">Keeps the business making sales, paying bills, and serving customers when something goes wrong.</p>
+<p>Lists what has to keep running, who makes decisions when the owner is away, how to recover data, and what to restore first. It covers attacks, provider outages, account lockouts, disasters, and key people being unavailable.</p>
+<p class="analogia">Key question: If I’m suddenly out tomorrow, how long can the business keep going?</p>
+<ul class="chips"><li>cash and payments</li><li>systems and data</li><li>who takes over</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan cena-pcv" data-cena="5"><div class="ctl"><span>Home during a power outage</span><button data-btn="" type="button">Pause</button></div>
+<div class="casa">
+<div class="dias"><span data-at="0">Hour 0</span><span data-at="1">Day 1</span><span data-at="2">Day 3</span><span data-at="3">Day 7</span></div>
+<div class="barras">
+<div class="bar"><span>💧 Water</span><i class="b agua" data-at="1"></i></div>
+<div class="bar"><span>🥫 Food</span><i class="b comida" data-at="2"></i></div>
+<div class="bar"><span>💊 Medication</span><i class="b remedio" data-at="3"></i></div>
+<div class="bar"><span>🔦 Lighting</span><i class="b luz" data-at="1"></i></div>
+</div>
+<div class="saldo" data-at="4">Backup lighting ran out first: <b>this month’s priority</b></div>
+</div></div>
+<div class="jl-txt">
+<p class="num">Plan 2</p>
+<h3>PCV — home and family</h3>
+<p class="bom">Helps your family get by when a service goes down or you can’t make decisions.</p>
+<p>Covers health, income, emergency savings, food, water, power, documents, passwords, and access. It also lists who in the family knows how to do what. The shortest bar shows what to improve first.</p>
+<p class="analogia">Key question: If I can’t make decisions tomorrow, how will my family get by?</p>
+<ul class="chips"><li>water and food</li><li>medication and documents</li><li>who knows what</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan cena-pcd" data-cena="5"><div class="ctl"><span>Your files when the cloud goes down</span><button data-btn="" type="button">Pause</button></div>
+<div class="nuvem">
+<div class="no n1" data-at="0">☁️ Cloud and email</div>
+<div class="corte" data-at="1">✂️ account locked or service down</div>
+<div class="nos">
+<div class="no" data-at="2">💾 a local copy of your files</div>
+<div class="no" data-at="3">🤖 AI that runs on your own computer</div>
+<div class="no" data-at="4">🗝️ someone else with emergency access</div>
+</div>
+</div></div>
+<div class="jl-txt">
+<p class="num">Plan 3</p>
+<h3>PCD — digital life</h3>
+<p class="bom">Keeps your files and systems usable and accessible without internet access or your help.</p>
+<p>Covers passwords, account recovery, copies outside the cloud, essential programs, and who can take over. It’s the new plan INEMA proposed to connect PCN and PCV.</p>
+<p class="analogia">Key question: If your account is locked today, what do you lose and who can get in?</p>
+<ul class="chips"><li>copy outside the cloud</li><li>passwords and account recovery</li><li>local AI</li></ul>
+</div>
+</article>
+</div>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th></th><th>PCN · business</th><th>PCV · home</th><th>PCD · digital</th></tr></thead>
+<tbody>
+<tr><th>Protects</th><td>cash, customers, staff</td><td>family, health, property</td><td>files, accounts, systems</td></tr>
+<tr><th>Money</th><td>working capital</td><td>family emergency savings</td><td>bills and subscriptions paid up</td></tr>
+<tr><th>People</th><td>successor and trained staff</td><td>who in the family takes over</td><td>who has emergency access</td></tr>
+<tr><th>First test</th><td>a day without Pix or a card reader</td><td>24 hours without power or internet</td><td>open the files without the cloud</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Important questions</p>
+<h2>What’s happened so far and how we know</h2>
+<p class="sub">The <span class="selo ok">confirmed</span> label means an official source or more than one news outlet backs the story. The <span class="selo rel">reported</span> label means the source is anonymous or the company hasn’t confirmed the story. The <span class="selo ale">claim</span> label means the figure came from the people behind the attack or from parties with a stake in the outcome. Screenshots taken on December 16, 2026.</p>
+<div class="questao">
+<h3 class="q-tit"><span>1</span>What’s happened in Brazil so far?</h3>
+<p class="sub">From November 6 to December 15, incidents affected a port, a hospital, a bank, and a police department.</p>
+<div class="prints">
+<figure><a href="https://transportemoderno.com.br/2026/12/15/ataque-hacker-deixa-prejuizo-superior-a-r-100-milhoes-no-porto-de-santos/" target="_blank" rel="noopener"><img alt="Transporte Moderno screenshot showing a headline about a cyberattack that caused more than R$100 million in losses at the Port of Santos" loading="lazy" src="../assets/prints/03-santos.jpg" width="900" height="540"/></a><figcaption><span class="selo ok">confirmed</span> <b>Port of Santos, since November 6.</b> The attack compromised about 170 servers and 42 applications. The port switched to logging cargo by hand, causing lines. <span class="selo ale">claim</span> The companies estimate losses of more than R$100 million. The port authority denies any losses. <i>Transporte Moderno, December 15.</i></figcaption></figure>
+<figure><a href="https://timesbrasil.com.br/brasil/einstein-e-alvo-de-segundo-ataque-hacker-em-dois-meses-dados-pessoais-de-pacientes-foram-acessados/" target="_blank" rel="noopener"><img alt="Times Brasil screenshot showing a headline about Einstein’s second cyberattack in two months" loading="lazy" src="../assets/prints/04b-einstein.jpg" width="900" height="540"/></a><figcaption><span class="selo ok">confirmed</span> <b>Hospital Albert Einstein.</b> In the second attack in two months, intruders accessed patients’ personal and health information. <span class="selo ale">claim</span> The group says it has 164 GB of data. <i>Times Brasil/CNBC, December 10.</i></figcaption></figure>
+<figure><a href="https://redemrio.com.br/pf-deflagra-operacao-servico-especializado-para-reprimir-fraudes-contra-a-caixa/" target="_blank" rel="noopener"><img alt="Rede MRio screenshot showing a headline about Brazil’s Federal Police launching Operação Serviço Especializado to combat fraud against Caixa" loading="lazy" src="../assets/prints/01-caixa-operacao.jpg" width="900" height="540"/></a><figcaption><span class="selo ok">confirmed</span> <b>Caixa and Brazil’s Federal Police, December 15.</b> A group recruited employees to generate security tokens. In less than a month, 3,168 tokens were generated and 25,839 Brazilian taxpayer IDs were looked up. <i>Rede MRio, December 15.</i></figcaption></figure>
+<figure><a href="https://atualmt.com.br/2026/12/15/policia-civil-mt-mira-grupo-suspeito-de-ataque-cibernetico-e-cumpre-mandados-em-dois-estados" target="_blank" rel="noopener"><img alt="AtualMT screenshot showing a headline about Mato Grosso Civil Police targeting a group suspected of a cyberattack" loading="lazy" src="../assets/prints/05b-mt.jpg" width="900" height="540"/></a><figcaption><span class="selo ok">confirmed</span> <b>Mato Grosso Civil Police.</b> Intruders used leaked passwords to get into the police department’s own systems. Police arrested three people. <i>AtualMT, December 15.</i></figcaption></figure>
+<figure><a href="https://tribunademinas.com.br/colunas/esplanada/11-12-2026/o-grande-assalto.html" target="_blank" rel="noopener"><img alt="Screenshot of the Esplanada column in Tribuna de Minas titled The Big Heist" loading="lazy" src="../assets/prints/02-caixa-coluna.jpg" width="900" height="540"/></a><figcaption><span class="selo rel">reported</span> <b>Caixa, December 11.</b> Citing sources with ties to the bank, a columnist reported that about R$140 million was stolen from an internal account through Pix. Caixa says it has no record of a recent financial loss. <i>Tribuna de Minas, December 11.</i></figcaption></figure>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> When a port switches to pen and paper, shipments get delayed and store shelves can run empty. You can feel the effects even if the attack targets someone else.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>2</span>What about the rest of the world? Why are the warnings getting more urgent?</h3>
+<p class="sub">A bank went offline, a hospital sent ambulances elsewhere, and leaders warned of a crisis.</p>
+<div class="prints">
+<figure><a href="https://thenightly.com.au/politics/australia/nab-online-services-restored-after-cyber-attack-disrupted-website-app-for-hours-c-23277965" target="_blank" rel="noopener"><img alt="The Nightly screenshot showing a headline about NAB restoring its website and app after a cyberattack took them offline for hours" loading="lazy" src="../assets/prints/06-nab.jpg" width="900" height="540"/></a><figcaption><span class="selo ok">confirmed</span> <b>Australia, December 9.</b> NAB, one of the country’s largest banks, lost its app and online banking for hours after a cyberattack overwhelmed its website. This kind of attack is called DDoS. There was no sign anyone accessed data. <i>The Nightly, December 9.</i></figcaption></figure>
+<figure><a href="https://www.nhpr.org/nh-news/2026-12-03/monadnock-hospital-ambulance-diversion-cheshire-medical-peterborough-keene-newhampshire" target="_blank" rel="noopener"><img alt="NHPR screenshot showing a headline about Monadnock hospital diverting ambulances" loading="lazy" src="../assets/prints/07-monadnock.jpg" width="900" height="540"/></a><figcaption><span class="selo ok">confirmed</span> <b>United States.</b> After a cybersecurity incident, Monadnock hospital has been diverting ambulances since November 9, for more than a month. The hospital suspended tests, and a nearby hospital filled up. <i>NHPR, December 3.</i></figcaption></figure>
+<figure><a href="https://www.showmetech.com.br/trump-microsoft-ciberataques-com-ia/" target="_blank" rel="noopener"><img alt="Showmetech screenshot showing a headline about Microsoft warning of a major AI-powered cyberattack within 60 days" loading="lazy" src="../assets/prints/10b-microsoft.jpg" width="900" height="540"/></a><figcaption><span class="selo ok">confirmed</span> <b>Microsoft, December 10–12.</b> Microsoft President Brad Smith warned that a cyberattack using AI could disrupt water, power, or food supplies in the next 60 days. He was describing a possible risk. <i>Showmetech, December 12.</i></figcaption></figure>
+<figure><a href="https://www.aninews.in/news/world/us/world-leaders-raise-ai-safety-concerns-at-g20-warn-of-cyber-threats-potential-catastrophe20261215014503/" target="_blank" rel="noopener"><img alt="ANI screenshot showing a headline about G20 leaders warning of cyber threats" loading="lazy" src="../assets/prints/11-g20.jpg" width="900" height="540"/></a><figcaption><span class="selo ok">confirmed</span> <b>G20, December 14–15.</b> Canadian Prime Minister Mark Carney said, “We’re all under attack, all the time. The number of attacks has increased tenfold.” <i>ANI, December 15.</i></figcaption></figure>
+<figure><a href="https://www.moh.gov.sg/newsroom/statement-on-recent-cybersecurity-incidents-in-healthcare-sector/" target="_blank" rel="noopener"><img alt="Screenshot of the statement from Singapore’s Ministry of Health" loading="lazy" src="../assets/prints/09-singapura.jpg" width="900" height="540"/></a><figcaption><span class="selo ok">confirmed</span> <b>Singapore, November 12.</b> The Ministry of Health reported unauthorized access at six health care organizations. Patient care continued. <i>Singapore Ministry of Health.</i></figcaption></figure>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> Think of a storm forecast. You may have no idea exactly when the storm will hit, but you’ll sleep better if you already have water and a flashlight on hand.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>3</span>Are these all AI attacks? Are the warnings overblown?</h3>
+<p class="sub">Some outages are routine technical failures. If you rely on the service, an outage can affect you the same way regardless of the cause.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Reasons to stay calm</h3>
+<ul class="lista">
+<li><div><strong>Technical problems caused several major outages.</strong><span>Microsoft, U.S. air traffic control, and Apple blamed recent outages on faulty updates and settings.</span></div></li>
+<li><div><strong>There’s no evidence of a coordinated attack.</strong><span>The sources give no indication that the incidents are connected.</span></div></li>
+<li><div><strong>AI can also help defend against attacks.</strong><span>Companies already use AI to find and fix security flaws before attackers can use them.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Reasons to prepare</h3>
+<ul class="lista sim">
+<li><div><strong>AI finds security flaws much faster.</strong><span>People are finding flaws in days that went unnoticed for years in software used around the world.</span></div></li>
+<li><div><strong>Many services rely on a few providers.</strong><span>A single provider can support thousands of websites, banks, and stores. If the provider goes down, they can all go down with it.</span></div></li>
+<li><div><strong>An attack and a technical failure can both take a service offline.</strong><span>Plan around how long you can manage without the service, whatever caused the outage.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> You keep a fire extinguisher handy because if a fire starts, you won’t have time to go to the store.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>4</span>How can an attack far away affect me at home?</h3>
+<p class="sub">Services depend on one another. One outage can cause another until you feel it in your wallet, at the grocery store, or at the hospital.</p>
+<div class="cascata">
+<div class="cx"><b>🏦 Banking and Pix</b><span>card declined, paycheck missing</span></div>
+<div class="cx"><b>⚡ Power and internet</b><span>stores, schools, and workplaces disrupted</span></div>
+<div class="cx"><b>🚢 Ports and transportation</b><span>shipments stalled, shelves empty, medication delayed</span></div>
+<div class="cx"><b>🏥 Hospitals</b><span>ambulances diverted, tests postponed</span></div>
+</div>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th>Without a backup in place</th><th>24 hours</th><th>7 days</th><th>30 days</th></tr></thead>
+<tbody>
+<tr><th>Pix and banking</th><td>high</td><td>critical</td><td>critical</td></tr>
+<tr><th>Power, water, or hospitals</th><td>critical (high for water)</td><td>critical</td><td>critical</td></tr>
+<tr><th>Internet, phone, and cloud services</th><td>high</td><td>critical</td><td>critical</td></tr>
+<tr><th>Fuel</th><td>moderate</td><td>critical</td><td>critical</td></tr>
+<tr><th>Grocery stores</th><td>moderate</td><td>high</td><td>critical</td></tr>
+<tr><th>AI services</th><td>moderate</td><td>high</td><td>high</td></tr>
+</tbody>
+</table>
+</div>
+<p class="mut">INEMA estimated these severity levels for planning. They describe what could happen.</p>
+</div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Before you start</p>
+<h2>What you need and what this plan can’t promise</h2>
+<p class="sub"><strong>You can do this without a computer.</strong> The tables are in the <a href="https://github.com/inematds/pcn-pcv/blob/main/PLANO.md" target="_blank" rel="noopener">plan</a> and fit on one sheet of paper.</p>
+<div class="duas">
+<div class="bloco">
+<h3>You’ll need</h3>
+<ul class="lista sim">
+<li><div><strong>Half an hour and a sheet of paper (or an AI chatbot).</strong><span>Claude, ChatGPT, or Codex can ask you the questions. You can also fill out the plan on paper.</span></div></li>
+<li><div><strong>A list of what you rely on every day.</strong><span>Banks, accounts, medications, and who takes care of whom.</span></div></li>
+<li><div><strong>A day everyone agrees on for the test.</strong><span>For a business, pick a slow day if you can.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>This plan can’t promise to</h3>
+<ul class="lista">
+<li><div><strong>Prevent an attack.</strong><span>It helps limit the damage and downtime. For help securing your systems, see the free audit below.</span></div></li>
+<li><div><strong>Tell you when an attack will happen.</strong><span>No one knows. Alerts tell you about the risk.</span></div></li>
+<li><div><strong>Replace professional advice, insurance, or a lawyer.</strong><span>Get professional help with succession and inheritance.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">In practice</p>
+<h2>Paste this prompt into your AI to get started today</h2>
+<ol class="tres">
+<li><p>Open Claude, ChatGPT, or Codex.</p></li>
+<li><p>Paste the prompt below. The AI will read the dossier and the plan, then ask you one question at a time.</p></li>
+<li><p>Answer the questions. When you're done, print the table and pick a day for your 24-hour test.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>This prompt is for the AI. All you need to do is copy it.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
+</div>
+<pre id="pedidoTxt">Read DOSSIE.md and PLANO.md in the https://github.com/inematds/pcn-pcv repository. First, explain what’s happening in 5 lines using plain language. Make clear which facts are confirmed and which are still unverified reports. Then help me make my plan. Ask whether it’s for my home (PCV) or my business (PCN). Ask one question at a time about what I rely on (banking, Pix, power, internet, water, food, medication, documents, cloud services, and people). For each item, suggest a backup option and help me rate how independently I can manage on a scale from AC0 to AC7. Don’t make up numbers. If I don’t know, write "test". At the end, give me a printable table and step-by-step instructions for a 24-hour test.</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>Just want to know what’s happening?</h3><p class="mut">Read the <a href="https://github.com/inematds/pcn-pcv/blob/main/DOSSIE.md" target="_blank" rel="noopener">full dossier</a>. For your business, run the <a href="https://inematds.github.io/auditoria-seguranca/guia/" target="_blank" rel="noopener">free security audit</a>.</p></div>
+<div class="bloco"><h3>Where can you download it?</h3><p class="mut">The files are all text and tables. Find them at <a href="https://github.com/inematds/pcn-pcv" target="_blank" rel="noopener">github.com/inematds/pcn-pcv</a>. For printable worksheets, see the <a href="https://inematds.github.io/continuidade-ciber/guia/" target="_blank" rel="noopener">Continuity Kit</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">Anyone can follow along. The <a href="https://github.com/inematds/pcn-pcv/blob/main/README.en.md" target="_blank" rel="noopener">README</a> has the sources, screenshots, and a fact-check for each news story.</p></div>
+</div>
+</div></div></section>
+
+<!-- VIDEO: explicavideo pcn-pcv -->
+
+
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Measured</p>
+<h2>The numbers and their sources</h2>
+<div class="numeros">
+<div class="numero"><b>3,168</b><span>security tokens generated in less than a month by a group that recruited Caixa employees. The group looked up 25,839 Brazilian taxpayer IDs (PF, Operação Serviço Especializado, December 15, 2026).</span></div>
+<div class="numero"><b>170</b><span>virtual servers and 42 critical applications were compromised in the attack on the Port of Santos (Transporte Moderno, December 15, 2026).</span></div>
+<div class="numero"><b>1+ month</b><span>of ambulances being diverted away from Monadnock hospital in the U.S., starting November 9, 2026 (NHPR, December 3, 2026).</span></div>
+<div class="numero"><b>10×</b><span>as many attacks, according to Canadian Prime Minister Mark Carney at the G20 (ANI, December 15, 2026).</span></div>
+</div>
+<p class="sub" style="font-size:.93rem">The <a href="https://github.com/inematds/pcn-pcv/blob/main/DOSSIE.md" target="_blank" rel="noopener">dossier</a> lists every source with a link, screenshot, and verification seal. Checked December 16, 2026.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Questions</p>
+<h2>Questions before you start</h2>
+<div class="faq">
+<details><summary>Do I need to code or install anything?</summary><p>No. Just read the report and fill out the tables on paper or with an AI chatbot.</p></details>
+<details><summary>Does it cost anything?</summary><p>The material is free and open to everyone. If you use an AI chatbot, you can use your own account. A free plan is enough for the questions.</p></details>
+<details><summary>Is this supposed to scare me?</summary><p>The goal is to turn worry into a plan. The report separates facts from rumors. Each step gives you one small, low-cost action to take.</p></details>
+<details><summary>Have the figures in the news been confirmed?</summary><p>Each case is labeled so you can see where the information came from. A columnist reported the R$140 million figure for Caixa, and Caixa denies any loss. The companies estimated the R$100 million figure for Santos. The criminals claimed they took 164 GB from Einstein.</p></details>
+<details><summary>What can I do first, today?</summary><p>Keep enough cash for a few days, have a backup way to pay, and print a list of important contacts. Then try the 24-hour test.</p></details>
+<details><summary>Will this work for a condo association, a school, or a city government?</summary><p>Yes. Use the business continuity plan: replace “business” with “service” and “customer” with “people you serve.” The report can help you get your team on board.</p></details>
+</div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+<h2>If your bank and internet went down tomorrow, how many days could your household get by?</h2>
+<p>You can read the PCN and PCV report and guide for free online at inema.club.</p>
+<div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a></div>
+<p class="tresv"><a href="https://github.com/inematds/pcn-pcv/blob/main/DOSSIE.md" target="_blank" rel="noopener">The report</a><a href="https://github.com/inematds/pcn-pcv/blob/main/PLANO.md" target="_blank" rel="noopener">The step-by-step plan</a><a href="https://github.com/inematds/pcn-pcv" target="_blank" rel="noopener">The project on GitHub</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <span>PCN and PCV · an INEMA kit</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/pcn-pcv" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Light theme</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Light theme", "temaEscuro": "Dark theme", "copiado": "Copied", "avisoCopiado": "Prompt copied.", "selecione": "Select the text and copy", "pausar": "Pause", "repetir": "Replay"};
+(function(){
+  var K='pcn-pcv-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>

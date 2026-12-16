@@ -1,0 +1,13 @@
+fontes/videos/
+dub_work/
+*.mp4
+*.webm
+.env
+__pycache__/
+fontes/pdfs/
+fontes/prints-brutos/
+.gerar/
+guia/assets/hero.png
+guia/assets/*.codex.log
+fontes/*.log
+guia/assets/quem-*.png
