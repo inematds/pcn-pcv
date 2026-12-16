@@ -88,3 +88,7 @@ autonomia observado · ação corretiva e data do novo teste. O primeiro serviç
 
 > A verdadeira autonomia é quando aquilo que você construiu continua existindo, funcionando e gerando valor mesmo na
 > sua ausência.
+
+## Decisões
+
+- 16/12/2026 (Nei): manter como projeto separado. Próximo passo futuro: um evento no eventos.inema.pro juntando os projetos de continuidade (pcn-pcv, continuidade-ciber, caminho-seguro, auditoria-seguranca, hackeando-bancos, série tempestade).
