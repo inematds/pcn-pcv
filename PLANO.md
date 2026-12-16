@@ -3,13 +3,16 @@
 **Segundo degrau.** O `DOSSIE.md` mostra o que está acontecendo. Este arquivo mostra como medir e reduzir o estrago na
 sua empresa (PCN) e na sua casa (PCV). Material educativo, não é consultoria.
 
-## Os dois planos
+## Os planos
 
 - **PCN — Plano de Continuidade dos Negócios.** Mantém a empresa operando num evento crítico: quem decide, como
   recuperar recursos, o que volta primeiro. Pergunta-chave: *se eu sumir amanhã, por quanto tempo a empresa continua?*
 - **PCV — Plano de Continuidade da Vida.** A mesma lógica para a casa e a família: saúde, renda, comida, água, energia,
   documentos, acessos digitais e quem assume. *Se amanhã eu não puder decidir, como minha família continua vivendo?*
   (PCV é uma proposta conceitual da INEMA; não tem a padronização que o PCN tem.)
+- **PCD — Plano de Continuidade Digital** (proposta INEMA). O pedaço que costura os dois: arquivos, contas, senhas e
+  recuperação de acesso, cópias fora da nuvem, programas indispensáveis e quem pode assumir. *Se a conta travar hoje, o
+  que você perde e quem consegue entrar?*
 
 | Dimensão | PCN / Negócios | PCV / Vida |
 |---|---|---|
