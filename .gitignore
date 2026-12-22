@@ -12,3 +12,6 @@ guia/assets/*.codex.log
 fontes/*.log
 guia/assets/quem-*.png
 fontes/textos/
+
+# anotações de sessão: só nesta máquina, o repositório é público (Nei, 22/12/2026)
+/handoffs/
