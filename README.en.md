@@ -40,6 +40,27 @@ Read DOSSIE.md and PLANO.md from the repository https://github.com/inematds/pcn-
 - Business security — [Free security audit](https://inematds.github.io/auditoria-seguranca/guia/)
 - LCP for your family: [Caminho Seguro](https://inematds.github.io/caminho-seguro/guia/en/)
 
+## What’s in the kit
+
+This kit helps you find out how many days your business and household can manage without banking services, internet access, or power, and build a plan with backups and a test. Here’s what you get:
+
+**The main pieces**
+
+- **[Report on the attacks (in Portuguese)](DOSSIE.md)**: covers the incidents from November and December 2026, with a date, a link, and a status label: confirmed, reported, or alleged.
+- **[The three plans: business, home, and digital life (in Portuguese)](PLANO.md)**: explains the plan for your business, the one for your family, and the one for accounts and files, each with its own key question.
+- **[Table of dependencies and backups (in Portuguese)](PLANO.md)**: lists 12 items, such as banking, water, and medication, and suggests a backup to set up and test for each one.
+- **[Autonomy score (in Portuguese)](PLANO.md)**: gives each item a score from 0 to 7, from stopping immediately to one year or more.
+- **[Absence test and simulation sheet (in Portuguese)](PLANO.md)**: shows what to test, from 24 hours to a permanent absence, and what to write down when something stops working.
+- **[Maturity ladder (in Portuguese)](PLANO.md)**: shows five levels, from everything depending on one person to the business running without them.
+- **[Prompt for your AI](README.en.md)**: asks the AI to explain the facts, ask about one item at a time, and give you the table and the test plan.
+
+**What else is included**
+
+- **[News screenshots](fontes/prints)**: stores 16 images of the news stories, with a credits list that gives the news outlet, date, headline, and link.
+- **[News fact-check (in Portuguese)](fontes/verificacao-noticias.md)**: shows what the sources say, where they disagree, and what can and can't be stated as fact.
+- **[Source analysis (in Portuguese)](fontes/ANALISE.md)**: summarizes the videos and documents the material is based on and what the report needs to say.
+- **[Screenshot program](tools/prints.sh)**: takes a screenshot of each page in a list of links and saves a copy. Requires the Chromium browser to be installed.
+
 ---
 
 ## The process from start to finish

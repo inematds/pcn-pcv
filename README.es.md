@@ -40,6 +40,27 @@ Lee el DOSSIE.md y el PLANO.md del repositorio https://github.com/inematds/pcn-p
 - Seguridad de la empresa: [Auditoría de seguridad gratuita](https://inematds.github.io/auditoria-seguranca/guia/)
 - PCV para la familia: [Caminho Seguro](https://inematds.github.io/caminho-seguro/guia/es/)
 
+## Qué incluye el kit
+
+Este kit te ayuda a saber cuántos días pueden aguantar tu empresa y tu hogar sin banco, internet o electricidad, y a armar un plan con alternativas y una prueba. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Dosier de los ataques (en portugués)](DOSSIE.md)**: cuenta los casos de noviembre y diciembre de 2026, con fecha, enlace y un sello: confirmado, testimonio o alegación.
+- **[Los tres planes: empresa, hogar y vida digital (en portugués)](PLANO.md)**: explica el plan de la empresa, el de la familia y el de cuentas y archivos, cada uno con su pregunta clave.
+- **[Tabla de dependencias y alternativas (en portugués)](PLANO.md)**: enumera 12 elementos, como banco, agua y medicamentos, y sugiere una alternativa para preparar y poner a prueba en cada uno.
+- **[Puntaje de autonomía (en portugués)](PLANO.md)**: asigna un puntaje de 0 a 7 a cada elemento, desde la dependencia inmediata hasta 365 días o más.
+- **[Prueba de ausencia y ficha del simulacro (en portugués)](PLANO.md)**: muestra qué poner a prueba, desde 24 horas hasta la ausencia permanente, y qué anotar cuando algo se detiene.
+- **[Escalera de madurez (en portugués)](PLANO.md)**: muestra cinco niveles, desde que todo dependa de una persona hasta que la operación siga sin ella.
+- **[Instrucción para tu IA](README.es.md)**: pide que la IA explique los hechos, pregunte por un elemento a la vez y entregue la tabla y el guion de la prueba.
+
+**Qué más incluye**
+
+- **[Capturas de pantalla de las noticias](fontes/prints)**: guarda 16 imágenes de las notas, con una lista de créditos que incluye medio, fecha, título y enlace.
+- **[Verificación de las noticias (en portugués)](fontes/verificacao-noticias.md)**: muestra qué dicen las fuentes, en qué difieren y qué se puede afirmar y qué no.
+- **[Análisis de las fuentes (en portugués)](fontes/ANALISE.md)**: resume los videos y documentos que dieron origen al material y lo que el dosier necesita decir.
+- **[Programa de capturas de pantalla](tools/prints.sh)**: toma una captura de cada página de una lista de enlaces y guarda una copia. Requiere tener instalado el navegador Chromium.
+
 ---
 
 ## El proceso, de principio a fin

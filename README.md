@@ -40,6 +40,27 @@ Leia o DOSSIE.md e o PLANO.md do repositório https://github.com/inematds/pcn-pc
 - Segurança da empresa: [Auditoria de segurança grátis](https://inematds.github.io/auditoria-seguranca/guia/)
 - PCV para a família: [Caminho Seguro](https://inematds.github.io/caminho-seguro/guia/)
 
+## O que vem no kit
+
+Este kit serve para você saber quantos dias a sua empresa e a sua casa aguentam sem banco, internet ou energia, e montar um plano com alternativas e teste. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Dossiê dos ataques](DOSSIE.md)**: conta os casos de novembro e dezembro de 2026, com data, link e um selo: confirmado, relato ou alegação.
+- **[Os três planos: empresa, casa e vida digital](PLANO.md)**: explica o plano da empresa, o da família e o de contas e arquivos, cada um com a sua pergunta-chave.
+- **[Tabela de dependências e alternativas](PLANO.md)**: lista 12 itens, como banco, água e remédios, e sugere uma alternativa para preparar e testar em cada um.
+- **[Índice de autonomia](PLANO.md)**: dá uma nota de 0 a 7 a cada item, da dependência imediata até 365 dias ou mais.
+- **[Teste de ausência e ficha da simulação](PLANO.md)**: mostra o que testar, de 24 horas até a ausência permanente, e o que anotar quando algo trava.
+- **[Escada de maturidade](PLANO.md)**: mostra cinco níveis, de tudo depender de uma pessoa até a operação seguir sem ela.
+- **[Prompt para a sua IA](README.md)**: pede que a IA explique os fatos, pergunte um item por vez e entregue a tabela e o roteiro do teste.
+
+**O que vem junto**
+
+- **[Prints das notícias](fontes/prints)**: guarda 16 imagens das matérias, com uma lista de créditos que traz veículo, data, título e link.
+- **[Checagem das notícias](fontes/verificacao-noticias.md)**: mostra o que as fontes dizem, onde divergem e o que dá ou não dá para afirmar.
+- **[Análise das fontes](fontes/ANALISE.md)**: resume os vídeos e documentos que deram origem ao material e o que o dossiê precisa dizer.
+- **[Programa de prints](tools/prints.sh)**: fotografa cada página de uma lista de links e guarda uma cópia. Pede o navegador Chromium instalado.
+
 ---
 
 ## O processo, do início ao fim
