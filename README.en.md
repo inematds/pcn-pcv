@@ -40,6 +40,13 @@ Read DOSSIE.md and PLANO.md from the repository https://github.com/inematds/pcn-
 - Business security — [Free security audit](https://inematds.github.io/auditoria-seguranca/guia/)
 - LCP for your family: [Caminho Seguro](https://inematds.github.io/caminho-seguro/guia/en/)
 
+## How much it costs
+
+The guide, the report, and the plan are free, and you can do everything on paper. If you want help from an AI chatbot, it uses your own account and your plan's usage limit. The kit doesn't charge for use. The only real cost is whatever you decide to set up, like extra supplies or a backup internet connection: check the prices.
+
+- **🧠 AI:** Optional: it explains the facts, asks about one item at a time, and builds the table and the test script. It counts against your account's usage limit.
+- **⚙️ Software, no AI:** You don't need to install anything to read the report and fill out the plan. The screenshot program is optional, uses the Chromium browser, and doesn't use any AI.
+
 ## What’s in the kit
 
 This kit helps you find out how many days your business and household can manage without banking services, internet access, or power, and build a plan with backups and a test. Here’s what you get:

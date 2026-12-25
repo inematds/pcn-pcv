@@ -40,6 +40,13 @@ Lee el DOSSIE.md y el PLANO.md del repositorio https://github.com/inematds/pcn-p
 - Seguridad de la empresa: [Auditoría de seguridad gratuita](https://inematds.github.io/auditoria-seguranca/guia/)
 - PCV para la familia: [Caminho Seguro](https://inematds.github.io/caminho-seguro/guia/es/)
 
+## Cuánto cuesta
+
+La guía, el dosier y el plan son gratis, y puedes hacer todo en papel. Si quieres ayuda de una IA de chat, esta usa tu cuenta y el límite de tu plan. El kit no cobra por uso. Solo te cuesta dinero lo que decidas preparar, como reservas o una segunda conexión a internet: revisa los precios.
+
+- **🧠 IA:** Opcional: explica los hechos, pregunta un elemento a la vez y arma la tabla y el guion de la prueba. Consume el límite de tu cuenta.
+- **⚙️ Programa, sin IA:** Leer el dosier y completar el plan no requiere instalar nada. El programa de capturas de pantalla es opcional, usa el navegador Chromium y no consume IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a saber cuántos días pueden aguantar tu empresa y tu hogar sin banco, internet o electricidad, y a armar un plan con alternativas y una prueba. Para eso, recibes lo siguiente:
